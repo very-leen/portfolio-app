@@ -1,0 +1,147 @@
+/* App.css */
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: hsl(0, 42%, 69%);
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.app-container {
+  max-width: 600px;
+  width: 100%;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.app-header {
+  border-bottom: 2px solid #ccc;
+  text-align: center;
+  padding: 10px 0;
+  background-color: #f9f9f9;
+}
+
+.app-header h1 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.main-content {
+  padding: 15px;
+}
+
+/* Form Section */
+.form-section {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 4px;
+  background-color: #f4f4f4;
+  margin-bottom: 15px;
+}
+
+.form-section h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.form-group {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.add-btn {
+  padding: 6px 20px;
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #eaeaea;
+}
+
+/* Search Section */
+.search-section {
+  margin-bottom: 15px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+/* Project List & Cards */
+.project-list-section {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+  min-height: 200px;
+}
+
+.project-card {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.image-placeholder {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  color: #888;
+  margin-right: 15px;
+}
+
+.project-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+}
+
+.project-info p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.no-projects {
+  text-align: center;
+  color: #888;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .app-container {
+    border: none;
+  }
+
+  body {
+    padding: 0;
+  }
+}
